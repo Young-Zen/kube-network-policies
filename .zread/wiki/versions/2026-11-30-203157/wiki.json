@@ -1,0 +1,229 @@
+{
+  "id": "2026-11-30-203157",
+  "generated_at": "2026-11-30T12:31:57.4927918Z",
+  "language": "zh",
+  "pages": [
+    {
+      "slug": "1-xiang-mu-gai-shu-ji-yu-nfqueue-de-yong-hu-tai-wang-luo-ce-lue-shi-shi",
+      "title": "项目概述：基于 NFQUEUE 的用户态网络策略实施",
+      "file": "1-xiang-mu-gai-shu-ji-yu-nfqueue-de-yong-hu-tai-wang-luo-ce-lue-shi-shi.md",
+      "section": "入门指南",
+      "level": "Beginner"
+    },
+    {
+      "slug": "2-kuai-su-kai-shi-shi-yong-kind-da-jian-ben-di-ji-qun-bing-bu-shu-yan-zheng",
+      "title": "快速开始：使用 KIND 搭建本地集群并部署验证",
+      "file": "2-kuai-su-kai-shi-shi-yong-kind-da-jian-ben-di-ji-qun-bing-bu-shu-yan-zheng.md",
+      "section": "入门指南",
+      "level": "Beginner"
+    },
+    {
+      "slug": "3-bu-shu-fang-shi-xiang-jie-yuan-sheng-qing-dan-helm-chart-yu-clusternetworkpolicy-crd",
+      "title": "部署方式详解：原生清单、Helm Chart 与 ClusterNetworkPolicy CRD",
+      "file": "3-bu-shu-fang-shi-xiang-jie-yuan-sheng-qing-dan-helm-chart-yu-clusternetworkpolicy-crd.md",
+      "section": "入门指南",
+      "group": "安装与部署",
+      "level": "Beginner"
+    },
+    {
+      "slug": "4-ming-ling-xing-can-shu-yu-yun-xing-mo-shi-fail-open-strict-mode-nfqueue-id-deng-he-xin-xuan-xiang",
+      "title": "命令行参数与运行模式：fail-open、strict-mode、nfqueue-id 等核心选项",
+      "file": "4-ming-ling-xing-can-shu-yu-yun-xing-mo-shi-fail-open-strict-mode-nfqueue-id-deng-he-xin-xuan-xiang.md",
+      "section": "入门指南",
+      "group": "安装与部署",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "5-shu-ju-mian-jia-gou-zong-lan-nftables-nfqueue-yu-jin-chu-li-xin-jian-lian-jie-de-she-ji-zhe-xue",
+      "title": "数据面架构总览：nftables NFQUEUE 与仅处理新建连接的设计哲学",
+      "file": "5-shu-ju-mian-jia-gou-zong-lan-nftables-nfqueue-yu-jin-chu-li-xin-jian-lian-jie-de-she-ji-zhe-xue.md",
+      "section": "深入解析",
+      "group": "核心架构",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "6-shu-ju-bao-sheng-ming-zhou-qi-cong-nei-he-lan-jie-yong-hu-tai-ping-gu-dao-pan-jue-hui-zhu-de-wan-zheng-liu-cheng",
+      "title": "数据包生命周期：从内核拦截、用户态评估到判决回注的完整流程",
+      "file": "6-shu-ju-bao-sheng-ming-zhou-qi-cong-nei-he-lan-jie-yong-hu-tai-ping-gu-dao-pan-jue-hui-zhu-de-wan-zheng-liu-cheng.md",
+      "section": "深入解析",
+      "group": "核心架构",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "7-ke-qian-ru-de-ku-shi-she-ji-yu-ren-yi-cni-die-jia-gong-cun-ji-di-san-fang-xiang-mu-ji-cheng-kindnet-duo-ji-qun-ce-lue",
+      "title": "可嵌入的库式设计：与任意 CNI 叠加共存及第三方项目集成（Kindnet、多集群策略）",
+      "file": "7-ke-qian-ru-de-ku-shi-she-ji-yu-ren-yi-cni-die-jia-gong-cun-ji-di-san-fang-xiang-mu-ji-cheng-kindnet-duo-ji-qun-ce-lue.md",
+      "section": "深入解析",
+      "group": "核心架构",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "8-policyevaluator-jie-kou-yu-verdict-yu-yi-accept-deny-next-de-cha-jian-qi-yue",
+      "title": "PolicyEvaluator 接口与 Verdict 语义：accept、deny、next 的插件契约",
+      "file": "8-policyevaluator-jie-kou-yu-verdict-yu-yi-accept-deny-next-de-cha-jian-qi-yue.md",
+      "section": "深入解析",
+      "group": "策略引擎与插件体系",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "9-ping-gu-liu-shui-xian-yu-ce-lue-ceng-ji-anp-biao-zhun-networkpolicy-banp-de-zhi-xing-shun-xu",
+      "title": "评估流水线与策略层级：ANP、标准 NetworkPolicy、BANP 的执行顺序",
+      "file": "9-ping-gu-liu-shui-xian-yu-ce-lue-ceng-ji-anp-biao-zhun-networkpolicy-banp-de-zhi-xing-shun-xu.md",
+      "section": "深入解析",
+      "group": "策略引擎与插件体系",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "10-biao-zhun-networkpolicy-ping-gu-qi-shi-xian-biao-qian-xuan-ze-qi-yu-peer-pi-pei-luo-ji",
+      "title": "标准 NetworkPolicy 评估器实现：标签选择器与 Peer 匹配逻辑",
+      "file": "10-biao-zhun-networkpolicy-ping-gu-qi-shi-xian-biao-qian-xuan-ze-qi-yu-peer-pi-pei-luo-ji.md",
+      "section": "深入解析",
+      "group": "策略引擎与插件体系",
+      "level": "Advanced"
+    },
+    {
+      "slug": "11-clusternetworkpolicy-ping-gu-qi-admin-baseline-liang-ji-ji-qun-ce-lue-yu-tier-yu-yi",
+      "title": "ClusterNetworkPolicy 评估器：Admin/Baseline 两级集群策略与 Tier 语义",
+      "file": "11-clusternetworkpolicy-ping-gu-qi-admin-baseline-liang-ji-ji-qun-ce-lue-yu-tier-yu-yi.md",
+      "section": "深入解析",
+      "group": "策略引擎与插件体系",
+      "level": "Advanced"
+    },
+    {
+      "slug": "12-nftables-gui-ze-tong-bu-yu-ip-ji-he-you-hua-managedips-an-xu-bu-huo-liu-liang-de-xing-neng-she-ji",
+      "title": "nftables 规则同步与 IP 集合优化：ManagedIPs 按需捕获流量的性能设计",
+      "file": "12-nftables-gui-ze-tong-bu-yu-ip-ji-he-you-hua-managedips-an-xu-bu-huo-liu-liang-de-xing-neng-she-ji.md",
+      "section": "深入解析",
+      "group": "数据面实现细节",
+      "level": "Advanced"
+    },
+    {
+      "slug": "13-conntrack-ji-cheng-yu-yan-ge-mo-shi-fang-huo-qiang-zhi-xing-qi-yi-jian-li-lian-jie-de-dong-tai-zhong-ping-gu",
+      "title": "conntrack 集成与严格模式防火墙执行器：已建立连接的动态重评估",
+      "file": "13-conntrack-ji-cheng-yu-yan-ge-mo-shi-fang-huo-qiang-zhi-xing-qi-yi-jian-li-lian-jie-de-dong-tai-zhong-ping-gu.md",
+      "section": "深入解析",
+      "group": "数据面实现细节",
+      "level": "Advanced"
+    },
+    {
+      "slug": "14-boundedfrequencyrunner-shi-jian-he-bing-shi-bai-zhong-shi-yu-zhou-qi-xing-qiang-zhi-de-tong-bu-mo-xing",
+      "title": "BoundedFrequencyRunner：事件合并、失败重试与周期性强制的同步模型",
+      "file": "14-boundedfrequencyrunner-shi-jian-he-bing-shi-bai-zhong-shi-yu-zhou-qi-xing-qiang-zhi-de-tong-bu-mo-xing.md",
+      "section": "深入解析",
+      "group": "数据面实现细节",
+      "level": "Advanced"
+    },
+    {
+      "slug": "15-wang-luo-bao-jie-xi-yu-netlink-fu-zhu-gong-ju-packet-jie-gou-yu-xie-yi-zi-duan-ti-qu",
+      "title": "网络包解析与 netlink 辅助工具：Packet 结构与协议字段提取",
+      "file": "15-wang-luo-bao-jie-xi-yu-netlink-fu-zhu-gong-ju-packet-jie-gou-yu-xie-yi-zi-duan-ti-qu.md",
+      "section": "深入解析",
+      "group": "数据面实现细节",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "16-nei-he-jian-rong-xing-yu-xian-jing-netfilter-bug-1766-yu-dns-prerouting-gou-zi-xiu-fu",
+      "title": "内核兼容性与陷阱：netfilter bug 1766 与 DNS PREROUTING 钩子修复",
+      "file": "16-nei-he-jian-rong-xing-yu-xian-jing-netfilter-bug-1766-yu-dns-prerouting-gou-zi-xiu-fu.md",
+      "section": "深入解析",
+      "group": "数据面实现细节",
+      "level": "Advanced"
+    },
+    {
+      "slug": "17-pod-xin-xi-ti-gong-zhe-informer-ben-di-jie-xi-qi-yu-duo-ji-ip-jie-xi-hui-tui-ji-zhi",
+      "title": "Pod 信息提供者：Informer、本地解析器与多级 IP 解析回退机制",
+      "file": "17-pod-xin-xi-ti-gong-zhe-informer-ben-di-jie-xi-qi-yu-duo-ji-ip-jie-xi-hui-tui-ji-zhi.md",
+      "section": "深入解析",
+      "group": "Pod 信息与流量归因",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "18-nri-yun-xing-shi-ji-cheng-cong-rong-qi-yun-xing-shi-zhi-jie-huo-qu-pod-ip-yi-xiao-chu-jing-tai-tiao-jian",
+      "title": "NRI 运行时集成：从容器运行时直接获取 Pod IP 以消除竞态条件",
+      "file": "18-nri-yun-xing-shi-ji-cheng-cong-rong-qi-yun-xing-shi-zhi-jie-huo-qu-pod-ip-yi-xiao-chu-jing-tai-tiao-jian.md",
+      "section": "深入解析",
+      "group": "Pod 信息与流量归因",
+      "level": "Advanced"
+    },
+    {
+      "slug": "19-dns-yu-ming-huan-cun-dai-li-xiu-tan-dns-ying-da-shi-xian-fqdn-ce-lue-npep-133-yu-ttl-guo-qi-yu-yi",
+      "title": "DNS 域名缓存代理：嗅探 DNS 应答实现 FQDN 策略（NPEP-133）与 TTL 过期语义",
+      "file": "19-dns-yu-ming-huan-cun-dai-li-xiu-tan-dns-ying-da-shi-xian-fqdn-ce-lue-npep-133-yu-ttl-guo-qi-yu-yi.md",
+      "section": "深入解析",
+      "group": "Pod 信息与流量归因",
+      "level": "Advanced"
+    },
+    {
+      "slug": "20-duo-tao-er-jin-zhi-bian-ti-standard-npa-v1alpha2-npa-v1beta1-iptracker-de-zu-zhuang-chai-yi",
+      "title": "多套二进制变体：standard、npa-v1alpha2、npa-v1beta1、iptracker 的组装差异",
+      "file": "20-duo-tao-er-jin-zhi-bian-ti-standard-npa-v1alpha2-npa-v1beta1-iptracker-de-zu-zhuang-chai-yi.md",
+      "section": "深入解析",
+      "group": "变体与多集群扩展",
+      "level": "Advanced"
+    },
+    {
+      "slug": "21-kube-ip-tracker-yu-ipcache-kua-ji-qun-ip-zhuang-tai-tong-bu-yu-cun-chu-hou-duan-ben-di-lru-bbolt-nei-qian-etcd",
+      "title": "kube-ip-tracker 与 ipcache：跨集群 IP 状态同步与存储后端（本地、LRU、bbolt、内嵌 etcd）",
+      "file": "21-kube-ip-tracker-yu-ipcache-kua-ji-qun-ip-zhuang-tai-tong-bu-yu-cun-chu-hou-duan-ben-di-lru-bbolt-nei-qian-etcd.md",
+      "section": "深入解析",
+      "group": "变体与多集群扩展",
+      "level": "Advanced"
+    },
+    {
+      "slug": "22-bian-xie-zi-ding-yi-ce-lue-cha-jian-ji-yu-iptrackernetworkpolicy-de-kuo-zhan-fan-shi",
+      "title": "编写自定义策略插件：基于 IPTrackerNetworkPolicy 的扩展范式",
+      "file": "22-bian-xie-zi-ding-yi-ce-lue-cha-jian-ji-yu-iptrackernetworkpolicy-de-kuo-zhan-fan-shi.md",
+      "section": "深入解析",
+      "group": "变体与多集群扩展",
+      "level": "Advanced"
+    },
+    {
+      "slug": "23-prometheus-zhi-biao-ti-xi-shu-ju-mian-yu-ce-lue-yin-qing-de-guan-jian-du-liang-yu-9080-zhi-biao-duan-dian",
+      "title": "Prometheus 指标体系：数据面与策略引擎的关键度量与 :9080 指标端点",
+      "file": "23-prometheus-zhi-biao-ti-xi-shu-ju-mian-yu-ce-lue-yin-qing-de-guan-jian-du-liang-yu-9080-zhi-biao-duan-dian.md",
+      "section": "深入解析",
+      "group": "可观测性与运维",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "24-pan-jue-ri-zhi-deny-all-none-mo-shi-tuo-chi-bao-chu-li-lu-jing-de-yi-bu-ri-zhi-yu-json-jie-gou-hua-shu-chu",
+      "title": "判决日志：deny/all/none 模式、脱离包处理路径的异步日志与 JSON 结构化输出",
+      "file": "24-pan-jue-ri-zhi-deny-all-none-mo-shi-tuo-chi-bao-chu-li-lu-jing-de-yi-bu-ri-zhi-yu-json-jie-gou-hua-shu-chu.md",
+      "section": "深入解析",
+      "group": "可观测性与运维",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "25-dan-yuan-ce-shi-yu-ji-zhun-ce-shi-yin-qing-shu-ju-mian-yu-yu-ming-huan-cun-de-ce-shi-ce-lue",
+      "title": "单元测试与基准测试：引擎、数据面与域名缓存的测试策略",
+      "file": "25-dan-yuan-ce-shi-yu-ji-zhun-ce-shi-yin-qing-shu-ju-mian-yu-yu-ming-huan-cun-de-ce-shi-ce-lue.md",
+      "section": "深入解析",
+      "group": "测试与工程实践",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "26-bats-duan-dao-duan-ji-cheng-ce-shi-ji-yu-kind-de-san-tao-e2e-ce-shi-tao-jian-yu-gu-zhang-pai-cha-ji-qiao",
+      "title": "BATS 端到端集成测试：基于 KIND 的三套 e2e 测试套件与故障排查技巧",
+      "file": "26-bats-duan-dao-duan-ji-cheng-ce-shi-ji-yu-kind-de-san-tao-e2e-ce-shi-tao-jian-yu-gu-zhang-pai-cha-ji-qiao.md",
+      "section": "深入解析",
+      "group": "测试与工程实践",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "27-xing-neng-wei-ji-zhun-fang-fa-lun-prometheus-cai-ji-apachebench-ya-ce-yu-conntrack-rong-liang-diao-you",
+      "title": "性能微基准方法论：Prometheus 采集、ApacheBench 压测与 conntrack 容量调优",
+      "file": "27-xing-neng-wei-ji-zhun-fang-fa-lun-prometheus-cai-ji-apachebench-ya-ce-yu-conntrack-rong-liang-diao-you.md",
+      "section": "深入解析",
+      "group": "测试与工程实践",
+      "level": "Advanced"
+    },
+    {
+      "slug": "28-ci-liu-shui-xian-yu-gou-jian-fa-bu-github-actions-gong-zuo-liu-makefile-yu-jing-xiang-fa-bu",
+      "title": "CI 流水线与构建发布：GitHub Actions 工作流、Makefile 与镜像发布",
+      "file": "28-ci-liu-shui-xian-yu-gou-jian-fa-bu-github-actions-gong-zuo-liu-makefile-yu-jing-xiang-fa-bu.md",
+      "section": "深入解析",
+      "group": "测试与工程实践",
+      "level": "Beginner"
+    }
+  ]
+}
